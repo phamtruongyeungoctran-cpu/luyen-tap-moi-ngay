@@ -1,0 +1,530 @@
+﻿<!DOCTYPE html>
+<html lang='vi'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Bài thi Cơ sở dữ liệu - MĐ 12</title>
+<link rel='icon' href='data:image/png;base64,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'>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#eef3f8;color:#17233b}
+header{background:linear-gradient(135deg,#0b4f8a,#0a7ea4);color:#fff;padding:22px 16px;text-align:center}
+header h1{margin:0 0 6px;font-size:26px}header p{margin:2px 0;opacity:.95}
+main{max-width:1050px;margin:22px auto;padding:0 14px 40px}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:18px;box-shadow:0 4px 18px rgba(20,50,90,.10)}
+h2{margin-top:0;color:#0b4f8a}label{display:block;font-weight:bold;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:11px;border:1px solid #b9c7d8;border-radius:9px;font-size:16px;font-family:inherit}
+textarea{line-height:1.45;resize:vertical}button{background:#0b6fa4;color:#fff;border:0;border-radius:9px;padding:12px 20px;font-size:16px;font-weight:bold;cursor:pointer;margin:8px 8px 0 0}
+button:hover{background:#095a87}button.secondary{background:#e8eff6;color:#0b4f8a}button.danger{background:#b42318}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:720px){.grid{grid-template-columns:1fr}}
+table{border-collapse:collapse;margin:8px 0 16px;min-width:280px}th,td{border:1px solid #b9c7d8;padding:7px 12px;text-align:left}th{background:#dcebf7}
+.schema{background:#f2f7fc;border-left:5px solid #0b6fa4;padding:12px 14px;border-radius:8px;line-height:1.6}
+.prompt{line-height:1.6;margin:14px 0 4px}.pts{color:#b42318;font-weight:bold}
+.sticky{position:sticky;top:0;z-index:5;background:#fff7e6;border:1px solid #f0c36d;border-radius:12px;padding:12px 16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-weight:bold;margin-bottom:16px}
+#timer{color:#b42318;font-size:20px}.symbols button{padding:6px 12px;font-size:18px;background:#e8eff6;color:#0b4f8a}
+.hidden{display:none!important}.note{color:#52657d;line-height:1.55}.score{font-size:30px;font-weight:bold;color:#0b6fa4}
+pre{white-space:pre-wrap;line-height:1.6;background:#f7fafc;border:1px solid #d7e3ef;border-radius:10px;padding:14px}
+.breakdown{width:100%}.breakdown td{vertical-align:top}.breakdown input{width:90px;padding:7px}
+.answerText{white-space:pre-wrap;max-width:430px;line-height:1.45}
+.tableWrap{overflow-x:auto;margin:6px 0 18px}.ansTable{width:100%;min-width:520px;margin:0}.ansTable td{padding:4px}.ansTable input{padding:8px;font-size:15px}.ansTable select{width:100%;padding:8px;font-size:16px;text-align:center}.dBlock{border:1px solid #c9d8ea;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fbfdff}.dBlock textarea,.dBlock input{width:100%;box-sizing:border-box}
+.logoBadge{display:inline-block;background:#fff;border-radius:18px;padding:10px 18px 4px;margin-bottom:12px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.logoBadge svg{display:block;margin:0 auto}
+.logoText{font-family:'Segoe Script','Brush Script MT',cursive;font-size:30px;font-weight:bold;color:#0b4f8a;line-height:1.1;margin-top:2px}
+#lockOverlay{position:fixed;inset:0;background:rgba(10,25,47,.96);color:#fff;z-index:9999;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+#lockOverlay .lockBox{max-width:560px}
+#lockOverlay h2{color:#ffd94d;font-size:30px}
+#violationInfo{color:#b42318}
+.phieu{background:#fff;color:#000;border:1px solid #999;padding:28px 34px;margin:18px 0;font-family:'Times New Roman',Times,serif;font-size:16px;line-height:1.45}
+.phieu .phead{border:1.5px solid #000;text-align:center;font-weight:bold;font-size:18px;padding:10px;margin:0 40px 14px}
+.phieu .pcenter{text-align:center}.phieu .pcenter p{margin:3px 0}
+.phieu .pcode{text-align:center;font-weight:bold;text-decoration:underline;font-size:18px;margin:12px 0}
+.phieu .pinfo{margin:14px 0}.phieu table{width:100%;border-collapse:collapse;margin:8px 0}
+.phieu th,.phieu td{border:1px solid #000;padding:7px 10px;background:#fff;color:#000;vertical-align:top}
+.phieu th{text-align:center}.phieu .pc{text-align:center}.phieu .pb{font-weight:bold}.phieu .pi{font-style:italic}
+.phieu{display:flex;flex-direction:column;min-height:275mm}.phieu .pfoot{width:100%;border-collapse:collapse;color:#333;font-size:13px;margin-top:auto}.phieu .pfoot td{border:0;padding:0;background:#fff}.phieu .pfoot .pf-left{text-align:left;width:33%}.phieu .pfoot .pf-center{text-align:center;width:34%}.phieu .pfoot .pf-right{text-align:right;width:33%}
+.phieu .psign{width:100%;border-collapse:collapse;text-align:center;margin-top:22px}.phieu .psign td{border:0;padding:0;background:#fff;width:50%;vertical-align:top;height:60px}
+@media print{header,#loginView,#adminPanel,#examView,#lockOverlay{display:none!important}main{margin:0;padding:0;max-width:none}#resultView{box-shadow:none;padding:0;margin:0}#resultView>*{display:none!important}#resultView>#phieuWrap{display:block!important}.phieu{border:0;margin:0;padding:0}}.phieu .ptop{width:100%;border-collapse:collapse;margin-bottom:10px}.phieu .ptop td{border:1.5px solid #000;text-align:center;padding:6px}.phieu .ptop .plogo{width:170px}.phieu .ptop img{width:110px;height:auto}.phieu .pdate{text-align:right;font-style:italic;margin:8px 0 10px;box-sizing:border-box;padding-right:4px}</style>
+</head>
+<body>
+<header>
+<div class='logoBadge'><img src='data:image/png;base64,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' alt='Logo BCTech' width='150' style='display:block;margin:0 auto'></div>
+<h1>TRƯỜNG CAO ĐẲNG KỸ THUẬT CÔNG NGHỆ BÀ RỊA – VŨNG TÀU</h1>
+<p>KIỂM TRA XÉT ĐIỀU KIỆN DỰ THI: CƠ SỞ DỮ LIỆU (MĐ 12)</p>
+<p>Trình độ: Cao đẳng | Nghề: Công nghệ thông tin | Hình thức: Thực hành | Thời gian: 120 phút</p>
+</header>
+<main>
+<section id='loginView' class='card'>
+<h2>Đăng nhập làm bài</h2>
+<p class='note'>Học sinh nhập họ tên, lớp và phòng thi, sau đó bấm Bắt đầu làm bài. Khi bấm Bắt đầu làm bài, hệ thống bốc ngẫu nhiên 1 trong 2 đề kiểm tra xét điều kiện, tự chấm theo thang điểm 10 và xuất file phiếu chấm điểm khi nộp bài.</p>
+<div class='grid'>
+<div><label for='studentName'>Họ và tên</label><input id='studentName' autocomplete='name' placeholder='Ví dụ: Nguyễn Văn An'></div>
+<div><label for='studentClass'>Lớp</label><input id='studentClass' placeholder='Ví dụ: CĐTH26A'></div>
+<div><label for='studentRoom'>Phòng thi</label><input id='studentRoom' placeholder='Ví dụ: P.301'></div>
+</div>
+<div style='margin:8px 0;font-weight:bold'>Thời gian làm bài: 120 phút. Mỗi học sinh chỉ được làm 1 lần. Hết 120 phút hệ thống tự động nộp bài.</div><button id='startBtn'>Bắt đầu làm bài</button>
+<hr style='margin:26px 0;border:0;border-top:1px solid #d7e3ef'>
+<h2>Admin</h2>
+<p class='note'>Admin nhập đúng email quản trị để xem đáp án, xem tất cả bài đã nộp, chỉnh điểm và xuất Excel toàn bộ lớp.</p>
+<label for='adminEmail'>Email admin</label>
+<input id='adminEmail' type='email' placeholder='Nhập email admin'>
+<button id='adminBtn' class='secondary'>Mở quyền admin</button>
+<p id='adminMsg' class='note'></p>
+</section>
+
+<section id='adminPanel' class='card hidden'>
+<h2>Khu vực admin</h2>
+<p class='note'>File Excel học sinh tải về đã được bảo vệ sheet; mật khẩu gỡ bảo vệ trong Excel là email admin. Khi máy chủ chung đã bật, mọi thiết bị nộp bài đều tự lưu bài lên máy chủ của ngapt@bctech.edu.vn và gửi phiếu thẳng vào email đó, admin mở ở máy nào cũng tải được tất cả bài đã nộp.</p>
+<label for='answerExam'>Xem đáp án mã đề</label>
+<select id='answerExam'></select>
+<pre id='answerText'></pre>
+<h2>Tất cả bài đã nộp</h2>
+<p class='note' id='subCount'></p>
+<p class='note'>Nhập mật khẩu admin của máy chủ rồi bấm Tải tất cả bài từ máy chủ để xem mọi bài học sinh đã nộp từ mọi điện thoại/laptop. Nếu máy chủ chưa bật, danh sách chỉ gồm bài đã nộp trên trình duyệt/máy này.</p>
+<label for='adminPass'>Mật khẩu admin máy chủ</label>
+<input id='adminPass' type='password' placeholder='Mật khẩu đã đặt trong backend'>
+<button id='loadBackendBtn' class='secondary'>Tải tất cả bài từ máy chủ</button>
+<p id='backendMsg' class='note'></p>
+<label for='subSearch'>Tìm theo họ tên / lớp / phòng thi / mã đề</label>
+<input id='subSearch' placeholder='Ví dụ: Nguyễn Văn An hoặc CĐTH26A'>
+<div id='submissionList'></div>
+<button id='exportAllBtn'>Xuất Excel toàn bộ (admin chỉnh sửa được)</button>
+<button id='exportJsonBtn' class='secondary'>Xuất file gom bài</button>
+<label for='importJsonFile' style='display:inline-block;margin:8px 0'>Nhập file gom bài từ máy khác</label>
+<input id='importJsonFile' type='file' accept='.json,application/json'>
+<button id='closeAdminBtn' class='secondary'>Đóng khu vực admin</button>
+</section>
+
+<section id='examView' class='hidden'>
+<div class='sticky'><span id='examInfo'></span><span id='violationInfo'>Vi phạm rời màn hình quá 30 giây: 0/3</span><span>Thời gian còn lại: <span id='timer'>120:00</span></span></div>
+<div class='card symbols'><b>Chèn ký hiệu:</b> <span id='symbolBar'></span><span class='note'> Bấm vào ô trả lời trước, rồi bấm ký hiệu cần chèn.</span></div>
+<div id='examBody'></div>
+<div class='card'><p class='note'>Kiểm tra lại trước khi nộp. Hết 90 phút hệ thống tự nộp bài.</p><button id='submitBtn'>Nộp bài và xuất phiếu chấm điểm</button></div>
+</section>
+
+<section id='resultView' class='card hidden'>
+<h2>Kết quả bài làm</h2>
+<p id='resultInfo'></p>
+<p>Tổng điểm: <span id='totalScore' class='score'></span> / 10</p>
+<div style='overflow-x:auto'><table class='breakdown'><thead><tr><th>Ý</th><th>Điểm tối đa</th><th>Điểm chấm</th><th>Bài làm của học sinh</th></tr></thead><tbody id='breakdownBody'></tbody></table></div>
+<p class='note' id='editNote'>Điểm do hệ thống tự chấm theo thang điểm. Chỉ admin mới chỉnh được điểm sau khi mở quyền admin bằng email quản trị.</p>
+<div id='phieuWrap'></div><p class='note' id='emailStatus'></p><button id='resendEmailBtn' class='secondary' style='display:none'>Gửi lại phiếu vào email ngapt@bctech.edu.vn</button>
+<button id='downloadBtn'>In / lưu PDF phiếu chấm điểm</button>
+<button id='phieuFileBtn' class='secondary'>Tải file phiếu chấm điểm</button>
+<button id='excelBtn' class='secondary' style='display:none'>Tải file Excel (admin)</button>
+<button id='againBtn' class='secondary'>Làm bài mới</button>
+</section>
+</main>
+<div id='lockOverlay' class='hidden'><div class='lockBox'><h2>CẢNH BÁO VI PHẠM</h2><p id='lockMsg' style='font-size:19px;line-height:1.6'></p><p>Trong lúc làm bài, học sinh không được mở tab khác, chuyển sang cửa sổ/ứng dụng khác hoặc thoát toàn màn hình. Vi phạm 3 lần hệ thống sẽ tự nộp bài.</p><button id='resumeBtn'>Quay lại làm bài</button></div></div>
+<script>
+'use strict';
+const ADMIN_EMAIL='ngapt@bctech.edu.vn';
+const BACKEND_URL='https://script.google.com/macros/s/AKfycbznwH63Hlz5lr59QYDHga1eYnuvehbanH4ChWr_7ozTJvoIJ73_ziAxwdf-TsDkybQ_Kw/exec'; // May chu chung cua ngapt@bctech.edu.vn (Google Apps Script).
+function backendUrl(){try{return (localStorage.getItem('csdl2026_backend_url')||BACKEND_URL||'').trim();}catch(e){return BACKEND_URL;}}
+const NL=String.fromCharCode(10);
+function R(name,cols,rows){return{name:name,cols:cols,rows:rows};}
+const EXAMS=[
+{s:'NHANVIEN(MANV, HOTEN, PHG); PHONGBAN(MAPHG, TENPHG); DUAN(MADA, TENDA, MAPHG, KINPHI)',r1:R('NHANVIEN1',['MANV','HOTEN','PHG'],[['NV01','Nguyễn Văn Hùng','P01'],['NV02','Trần Thị Mai','P01'],['NV03','Lê Văn Nam','P02'],['NV04','Phạm Văn Phúc','P03']]),r2:R('NHANVIEN2',['MANV','HOTEN','PHG'],[['NV02','Trần Thị Mai','P01'],['NV04','Phạm Văn Phúc','P03'],['NV05','Đỗ Thị Quyên','P02'],['NV06','Hoàng Văn Sơn','P04']]),cq:'Viết biểu thức Đại số quan hệ lấy ra Họ tên nhân viên thuộc phòng ban Nghiên cứu tham gia dự án có KINPHI > 500. Lưu ý lược đồ không có quan hệ tham gia riêng, liên kết qua phòng ban.',dq:'Tìm ràng buộc toàn vẹn tham chiếu giữa DUAN với PHONGBAN, NHANVIEN với PHONGBAN và ràng buộc miền giá trị KINPHI > 0.',aAns:'Khóa chính: NHANVIEN(MANV), PHONGBAN(MAPHG), DUAN(MADA). Khóa ngoại: NHANVIEN.PHG tham chiếu PHONGBAN.MAPHG; DUAN.MAPHG tham chiếu PHONGBAN.MAPHG.',cAns:'π_HOTEN(σ_(TENPHG = Nghiên cứu ∧ KINPHI > 500)(NHANVIEN ⋈_(PHG = MAPHG) PHONGBAN ⋈ DUAN))',dAns:'Mọi PHG trong NHANVIEN và mọi MAPHG trong DUAN phải tồn tại trong PHONGBAN; KINPHI > 0; khóa chính không trùng và không NULL.',aCk:[[.4,'nhanvien','manv'],[.4,'phongban','maphg'],[.6,'duan','mada'],[.6,'khoangoai',['phg','maphg']]],cCk:[[.25,['π','pi('],'hoten'],[.25,['σ','sigma']],[.25,'nghiencuu'],[.25,'kinphi>500',['⋈','join','ketnoi']]],dCk:[[.7,'duan','maphg','phongban'],[.7,'nhanvien','phg','phongban'],[.6,'kinphi>0']],cl:{q:'R trên U = (ABCDEGHIJ), F = {A → BC, E → GC, B → EH, AC → I, GD → AH, D → JG}. Tính {ED}+.',steps:'{ED}+: E→GC và D→JG được CDEGJ; GD→AH được ACDEGHJ; A→BC được ABCDEGHJ; AC→I được ABCDEGHIJ.',res:'ABCDEGHIJ'},ky:{q:'Q(GHIKLM), F = {GH → L, I → M, L → K, HM → G, GK → I, H → L}. Xác định tất cả các khóa.',an:'Tập nguồn N = {H}; tập đích Đ = {}; tập trung gian TG = {G, I, K, L, M}.',pr:'H bắt buộc có mặt. {HG}+, {HI}+, {HM}+ đều bằng toàn bộ Q; {HK}+ và {HL}+ chỉ được {H, K, L}.',res:['GH','HI','HM']},cls:[{q:'Cho quan hệ R trên tập thuộc tính U = (ABCDEGHIJ) và F = {A → BC, E → GC, B → EH, AC → I, GD → AH, D → JG}. Hãy tính bao đóng của tập thuộc tính {ED}+.',steps:'{ED}+: E→GC và D→JG được CDEGJ; GD→AH được ACDEGHJ; A→BC được ABCDEGHJ; AC→I được ABCDEGHIJ; không thêm được nữa.',res:'ABCDEGHIJ'},{q:'Cho lược đồ quan hệ Q(ABCDEGH) và tập phụ thuộc hàm F = {AB → C, B → D, CD → E, E → GH}. Hãy tính bao đóng của tập thuộc tính {A, B}+.',steps:'{AB}+: AB→C và B→D được ABCD; CD→E được ABCDE; E→GH được ABCDEGH; không thêm được nữa.',res:'ABCDEGH'},{q:'Cho lược đồ quan hệ Q(ABCDEH) và tập phụ thuộc hàm F = {A → CD, B → E, CD → H, E → A}. Hãy tính bao đóng của tập thuộc tính {B}+.',steps:'{B}+: B→E được BE; E→A được ABE; A→CD được ABCDE; CD→H được ABCDEH; không thêm được nữa.',res:'ABCDEH'}],kys:[{q:'Cho lược đồ quan hệ Q(ABCDEG) và tập phụ thuộc hàm F = {A → B, BC → D, D → E, E → G, G → A}. Hãy xác định tất cả các khóa của lược đồ quan hệ Q.',an:'Tập nguồn N = {C}; tập đích Đ = {}; tập trung gian TG = {A, B, D, E, G}.',pr:'C bắt buộc có mặt vì không xuất hiện ở vế phải. {AC}+, {BC}+, {CD}+, {CE}+, {CG}+ đều bằng toàn bộ Q; từng thuộc tính đơn lẻ chưa đủ nên các cặp trên là khóa.',res:['AC','BC','DC','EC','GC']},{q:'Cho lược đồ quan hệ Q(GHIKLM) và tập phụ thuộc hàm F = {GH → L, I → M, L → K, HM → G, GK → I, H → L}. Hãy xác định tất cả các khóa của lược đồ quan hệ Q.',an:'Tập nguồn N = {H}; tập đích Đ = {}; tập trung gian TG = {G, I, K, L, M}.',pr:'H bắt buộc có mặt. {GH}+, {HI}+, {HM}+ đều bằng toàn bộ Q; {HK}+ và {HL}+ chỉ được {H, K, L}.',res:['GH','HI','HM']}]},
+{s:'MONHOC(MAMH, TENMH, SOTINCHI); GIANGVIEN(MAGV, HOTENGV, MAKHOA); PHANCONG(MAGV, MAMH, HOCKY, NAMHOC)',r1:R('MONHOC1',['MAMH','TENMH','SOTINCHI'],[['MH01','Cơ sở dữ liệu','3'],['MH02','Lập trình C','4'],['MH03','Mạng máy tính','3'],['MH04','Web cơ bản','3']]),r2:R('MONHOC2',['MAMH','TENMH','SOTINCHI'],[['MH02','Lập trình C','4'],['MH03','Mạng máy tính','3'],['MH05','Hệ điều hành','3'],['MH06','Phân tích CSDL','3']]),cq:'Viết biểu thức Đại số quan hệ lấy ra Họ tên giảng viên phân công dạy môn Cơ sở dữ liệu trong Học kỳ 1 năm 2025-2026.',dq:'Tìm ràng buộc toàn vẹn tham chiếu giữa PHANCONG với GIANGVIEN, MONHOC và ràng buộc miền giá trị SOTINCHI > 0.',aAns:'Khóa chính: MONHOC(MAMH), GIANGVIEN(MAGV), PHANCONG(MAGV, MAMH, HOCKY, NAMHOC). Khóa ngoại: PHANCONG.MAGV tham chiếu GIANGVIEN.MAGV; PHANCONG.MAMH tham chiếu MONHOC.MAMH; GIANGVIEN.MAKHOA tham chiếu KHOA.MAKHOA nếu có quan hệ KHOA (lược đồ đề bài chưa cho quan hệ KHOA).',cAns:'π_HOTENGV(σ_(TENMH = Cơ sở dữ liệu ∧ HOCKY = Học kỳ 1 ∧ NAMHOC = 2025-2026)(GIANGVIEN ⋈ PHANCONG ⋈ MONHOC))',dAns:'Mọi MAGV trong PHANCONG phải tồn tại trong GIANGVIEN; mọi MAMH phải tồn tại trong MONHOC; SOTINCHI > 0; khóa chính không trùng và không NULL.',aCk:[[.4,'monhoc','mamh'],[.4,'giangvien','magv'],[.6,'phancong','magv','mamh'],[.6,'khoangoai','phancong']],cCk:[[.25,['π','pi('],'hotengv'],[.25,['σ','sigma']],[.25,'cosodulieu'],[.25,'2025-2026',['⋈','join','ketnoi']]],dCk:[[.7,'phancong','magv','giangvien'],[.7,'mamh','monhoc'],[.6,'sotinchi>0']],cl:{q:'Q(ABCDEH), F = {A → CD, B → E, CD → H, E → A}. Tính {B}+.',steps:'{B}+: B→E được BE; E→A được ABE; A→CD được ABCDE; CD→H được ABCDEH.',res:'ABCDEH'},ky:{q:'Q(ABCDE), F = {AB → C, C → D, D → E, E → A}. Xác định tất cả các khóa.',an:'Tập nguồn N = {B}; tập đích Đ = {}; tập trung gian TG = {A, C, D, E}.',pr:'B bắt buộc có mặt. {AB}+, {BC}+, {BD}+, {BE}+ đều bằng toàn bộ Q; {B}+ chỉ bằng {B}.',res:['AB','BC','BD','BE']},cls:[{q:'Cho lược đồ quan hệ Q(ABCDEH) và tập phụ thuộc hàm F = {A → CD, B → E, CD → H, E → A}. Hãy tính bao đóng của tập thuộc tính {B}+.',steps:'{B}+: B→E được BE; E→A được ABE; A→CD được ABCDE; CD→H được ABCDEH; không thêm được nữa.',res:'ABCDEH'},{q:'Cho lược đồ quan hệ Q(ABCDEG) và tập phụ thuộc hàm F = {AB → C, B → D, CD → E, E → G}. Hãy tính bao đóng của tập thuộc tính {A, B}+.',steps:'{AB}+: AB→C và B→D được ABCD; CD→E được ABCDE; E→G được ABCDEG; không thêm được nữa.',res:'ABCDEG'},{q:'Cho lược đồ quan hệ Q(ABCDEGH) và tập phụ thuộc hàm F = {A → B, BC → D, D → EG, G → H}. Hãy tính bao đóng của tập thuộc tính {A, C}+.',steps:'{AC}+: A→B được ABC; BC→D được ABCD; D→EG được ABCDEG; G→H được ABCDEGH; không thêm được nữa.',res:'ABCDEGH'}],kys:[{q:'Cho lược đồ quan hệ Q(ABCDE) và tập phụ thuộc hàm F = {AB → C, C → D, D → E, E → A}. Hãy xác định tất cả các khóa của lược đồ quan hệ Q.',an:'Tập nguồn N = {B}; tập đích Đ = {}; tập trung gian TG = {A, C, D, E}.',pr:'B bắt buộc có mặt. {AB}+, {BC}+, {BD}+, {BE}+ đều bằng toàn bộ Q; {B}+ chỉ bằng {B}.',res:['AB','BC','BD','BE']},{q:'Cho lược đồ quan hệ Q(ABCDEGH) và tập phụ thuộc hàm F = {AB → CD, B → E, DE → G, G → H, H → A}. Hãy xác định tất cả các khóa của lược đồ quan hệ Q.',an:'Tập nguồn N = {B}; tập đích Đ = {C}; tập trung gian TG = {A, D, E, G, H}.',pr:'B bắt buộc có mặt. {AB}+, {BD}+, {BG}+, {BH}+ bằng toàn bộ Q; {BC}+ và {BE}+ chưa đủ.',res:['AB','BD','BG','BH']}]}
+];
+const FIELDS=[
+{id:'a',label:'Câu 1a - Khóa chính, khóa ngoại',max:1,rows:5},
+{id:'bu',label:'Câu 1b - Phép hợp',max:.34,rows:3},
+{id:'bi',label:'Câu 1b - Phép giao',max:.33,rows:3},
+{id:'bd',label:'Câu 1b - Phép trừ',max:.33,rows:3},
+{id:'c',label:'Câu 1c - Đại số quan hệ',max:1,rows:4},
+{id:'d',label:'Câu 1d - Ràng buộc toàn vẹn',max:1,rows:5},
+{id:'s2',label:'Câu 2 - Các bước tính bao đóng',max:.6,rows:6},
+{id:'k2',label:'Câu 2 - Kết luận bao đóng',max:.4,rows:2},
+{id:'s3',label:'Câu 3 - Các bước tính bao đóng',max:.6,rows:6},
+{id:'k3',label:'Câu 3 - Kết luận bao đóng',max:.4,rows:2},
+{id:'s4',label:'Câu 4 - Các bước tính bao đóng',max:.6,rows:6},
+{id:'k4',label:'Câu 4 - Kết luận bao đóng',max:.4,rows:2},
+{id:'a5',label:'Câu 5 - Phân tích vế trái, vế phải, tập nguồn',max:.3,rows:3},{id:'p5',label:'Câu 5 - Tìm khóa (bảng Xi)',max:.6,rows:8},
+{id:'k5',label:'Câu 5 - Kết luận tất cả các khóa',max:.6,rows:2},
+{id:'a6',label:'Câu 6 - Phân tích vế trái, vế phải, tập nguồn',max:.3,rows:3},{id:'p6',label:'Câu 6 - Tìm khóa (bảng Xi)',max:.6,rows:8},
+{id:'k6',label:'Câu 6 - Kết luận tất cả các khóa',max:.6,rows:2}
+];
+function norm(s){return String(s||'').toLowerCase().normalize('NFD').split('').filter(function(ch){var c=ch.charCodeAt(0);return c<0x300||c>0x36f;}).join('').split('đ').join('d');}
+function compact(s){return norm(s).split('').filter(function(ch){return ch>' ';}).join('');}
+function round2(x){return Math.round(x*100)/100;}
+function tokenMatch(text,tok){if(Array.isArray(tok))return tok.some(function(t){return tokenMatch(text,t);});return text.indexOf(compact(tok))>=0;}
+function checkScore(text,checks){var t=compact(text),sum=0;checks.forEach(function(ch){var ok=true;for(var i=1;i<ch.length;i++){if(!tokenMatch(t,ch[i]))ok=false;}if(ok)sum+=ch[0];});return round2(sum);}
+function setScore(pred,exp,max){if(!pred.length||!exp.length)return 0;var tp=pred.filter(function(x){return exp.indexOf(x)>=0;}).length;if(!tp)return 0;var p=tp/pred.length,r=tp/exp.length;return round2(max*2*p*r/(p+r));}
+function parseIds(text){var m=String(text||'').toUpperCase().match(/[A-Z]+[0-9]+/g)||[];return Array.from(new Set(m));}
+const AKEYS=[
+{pk:[['nhanvien',['manv']],['phongban',['maphg']],['duan',['mada']]],fk:[['nhanvien','phg','phongban'],['duan','maphg','phongban']]},
+{pk:[['monhoc',['mamh']],['giangvien',['magv']],['phancong',['magv','mamh','hocky','namhoc']]],fk:[['phancong','magv','giangvien'],['phancong','mamh','monhoc']]}
+];
+function segScore(text,checks){var segs=String(text||'').split(/[\n;]+/).map(compact).filter(Boolean);var sum=0;checks.forEach(function(ch){var ok=segs.some(function(sg){for(var i=1;i<ch.length;i++){if(!tokenMatch(sg,ch[i]))return false;}return true;});if(ok)sum+=ch[0];});return round2(sum);}
+function gradeA(ex,idx,text){
+ var key=AKEYS[idx];if(!key)return segScore(text,ex.aCk);
+ var lines=String(text||'').split(NL).map(compact).filter(Boolean);
+ function lineOf(rel){var c=lines.map(function(l){return{l:l,i:l.indexOf(rel)};}).filter(function(x){return x.i>=0;}).sort(function(x,y){return x.i-y.i;});return c.length?c[0].l:'';}
+ var pkScore=0;key.pk.forEach(function(p){var line=lineOf(p[0]);var pkPart=line.split('khoangoai')[0];var hit=p[1].filter(function(a){return pkPart.indexOf(a)>=0;}).length;pkScore+=.6/key.pk.length*hit/p[1].length;});
+ var fkScore=0;key.fk.forEach(function(f){var line=lineOf(f[0]);var fkPart=line.split('khoangoai')[1]||((line.indexOf('thamchieu')>=0||line.indexOf('->')>=0)?line:'');if(fkPart.indexOf(f[1])>=0&&fkPart.indexOf(f[2])>=0)fkScore+=.4/key.fk.length;else if(fkPart.indexOf(f[1])>=0)fkScore+=.4/key.fk.length;});
+ return round2(Math.min(1,pkScore+fkScore));
+}
+const DREL=['duan','phancong'];
+const DLABELS=['Tham chiếu 1','Tham chiếu 2','Miền giá trị'];
+function relNames(ex){return ex.s.split(';').map(function(p){return p.split('(')[0].trim();});}
+function expectedImpact(ex,idx,ci){var rels=relNames(ex),map={};rels.forEach(function(r){map[r.toLowerCase()]=['-','-','-'];});if(ci<2){var f=AKEYS[idx].fk[ci];map[f[0]]=['+','-','+'];map[f[2]]=['-','+','+'];}else if(ci===2&&DREL[idx]){map[DREL[idx]]=['+','-','+'];}else{rels.forEach(function(r){map[r.toLowerCase()]=['+','-','+'];});}return map;}
+function gradeD(ex,idx,text){text=String(text||'');if(text.indexOf('Bảng tầm ảnh hưởng')<0)return segScore(text,ex.dCk);var lines=text.split(NL);var content=lines.filter(function(l){return l.indexOf('Nội dung:')===0;}).map(function(l){return l.slice(9);}).join(NL);if(!content)content=lines.filter(function(l){return l.indexOf('Nội dung các ràng buộc:')===0;}).map(function(l){return l.slice(24);}).join(NL);var contexts=lines.filter(function(l){return l.indexOf('Bối cảnh:')===0;}).map(function(l){return compact(l.slice(9));});var rels=relNames(ex);var ctxOk=contexts.filter(function(c){return c&&(rels.some(function(r){return c.indexOf(r.toLowerCase())>=0;})||c.indexOf('toanbo')>=0||c.indexOf('tatca')>=0);}).length;if(contexts.some(function(c){return rels.every(function(r){return c.indexOf(r.toLowerCase())>=0;});}))ctxOk=3;var correct=0,total=0,ops=['them','xoa','sua'];for(var ci=0;ci<3;ci++){var line=lines.filter(function(l){return l.indexOf('Bảng tầm ảnh hưởng RBTV'+(ci+1))>=0;})[0]||'';var lc=compact(line),exp=expectedImpact(ex,idx,ci);var segs=lc.split('|');rels.forEach(function(r){var seg=segs.filter(function(s){return s.indexOf(r.toLowerCase())>=0;})[0]||'';ops.forEach(function(op,oi){total++;var pos=seg.indexOf(op);if(pos>=0&&seg.charAt(pos+op.length)===exp[r.toLowerCase()][oi])correct++;});});}return round2(Math.min(1,segScore(content,ex.dCk)*.25+ctxOk/3*.2+(total?correct/total*.3:0)));}
+function dAnswerText(ex){var idx=EXAMS.indexOf(ex),rels=relNames(ex),out=['Câu 1d (1,0 điểm) - trình bày từng ràng buộc theo mẫu: Nội dung, Bối cảnh, Bảng tầm ảnh hưởng.','Nội dung các ràng buộc: '+ex.dAns,'Bối cảnh: các quan hệ liên quan trong lược đồ '+rels.join(', ')+'.'];for(var ci=0;ci<3;ci++){var exp=expectedImpact(ex,idx,ci);out.push('Bảng tầm ảnh hưởng RBTV'+(ci+1)+' ('+DLABELS[ci]+'): '+rels.map(function(r){var e=exp[r.toLowerCase()];return r+' Thêm '+e[0]+' Xóa '+e[1]+' Sửa '+e[2];}).join(' | '));}return out.join(NL);}
+function tupleKeys(text){return Array.from(new Set(String(text||'').split(NL).map(function(l){return l.trim().replace(/^\(|\)$/g,'');}).filter(Boolean).map(function(l){return l.split(',').map(compact).join('|');})));}
+function gradeClosureSteps(text,res){
+ var s=String(text||''),up=s.toUpperCase(),mentioned=res.split('').filter(function(ch){return up.indexOf(ch)>=0;}).length;
+ return round2(((s.indexOf('→')>=0||s.indexOf('->')>=0)?.2:0)+.2*mentioned/res.length+.2*Math.min(s.trim().length/60,1));
+}
+function gradeKeyAnalysis(text){var c=compact(text);return round2((c.indexOf('vetrai')>=0?.1:0)+(c.indexOf('vephai')>=0?.1:0)+(c.indexOf('tapnguon')>=0?.1:0));}
+function gradeKeySteps(text){
+ var s=String(text||''),c=compact(s);
+ var lines=s.split(NL).filter(function(x){return x.trim();}).length;
+ return round2(((c.indexOf('baodong')>=0||s.indexOf('+')>=0||s.indexOf('|')>=0)?.2:0)+.2*Math.min(Math.max(s.trim().length/70,lines/2),1)+((s.indexOf('→')>=0||s.indexOf('->')>=0||s.indexOf('+')>=0||s.indexOf('|')>=0||c.indexOf('baodong')>=0)?.2:0));
+}
+function gradeKeys(text,res){
+ var pred=String(text||'').split(';').map(function(seg){return seg.trim();}).filter(function(seg){return seg&&/^[A-Za-z, {}+]+$/.test(seg);}).map(function(seg){return Array.from(new Set(seg.toUpperCase().match(/[A-Z]/g)||[])).sort().join('');}).filter(Boolean);
+ var exp=res.map(function(k){return k.split('').sort().join('');});
+ return setScore(Array.from(new Set(pred)),exp,.6);
+}
+function gradeExam(ex,ans){
+ var map={};ex.r1.rows.concat(ex.r2.rows).forEach(function(r){map[r[0]]=r.map(compact).join('|');});
+ var ids1=ex.r1.rows.map(function(r){return r[0];}),ids2=ex.r2.rows.map(function(r){return r[0];});
+ var union=Array.from(new Set(ids1.concat(ids2))).map(function(id){return map[id];}),inter=ids1.filter(function(x){return ids2.indexOf(x)>=0;}).map(function(id){return map[id];}),diff=ids1.filter(function(x){return ids2.indexOf(x)<0;}).map(function(id){return map[id];});
+ var sc={},idx=EXAMS.indexOf(ex);
+ sc.a=gradeA(ex,idx,ans.a);
+ sc.bu=setScore(tupleKeys(ans.bu),union,.34);
+ sc.bi=setScore(tupleKeys(ans.bi),inter,.33);
+ sc.bd=setScore(tupleKeys(ans.bd),diff,.33);
+ sc.c=checkScore(ans.c,ex.cCk);
+ sc.d=gradeD(ex,idx,ans.d);
+ ['s2','s3','s4'].forEach(function(id,i){sc[id]=gradeClosureSteps(ans[id],ex.cls[i].res);});
+ ['k2','k3','k4'].forEach(function(id,i){var letters=Array.from(new Set((String(ans[id]||'').toUpperCase().match(/[A-Z]/g)||[])));sc[id]=setScore(letters,ex.cls[i].res.split(''),.4);});
+ sc.a5=gradeKeyAnalysis(ans.a5);sc.p5=gradeKeySteps(ans.p5);sc.k5=gradeKeys(ans.k5,ex.kys[0].res);
+ sc.a6=gradeKeyAnalysis(ans.a6);sc.p6=gradeKeySteps(ans.p6);sc.k6=gradeKeys(ans.k6,ex.kys[1].res);
+ var total=round2(FIELDS.reduce(function(sum,f){return sum+(sc[f.id]||0);},0));
+ return{scores:sc,total:total};
+}
+function tupleText(rel,row){return '('+row.join(', ')+')';}
+function answerText(ex){
+ var map={};ex.r1.rows.concat(ex.r2.rows).forEach(function(r){map[r[0]]=r;});
+ var ids1=ex.r1.rows.map(function(r){return r[0];}),ids2=ex.r2.rows.map(function(r){return r[0];});
+ function table(ids){var head=ex.r1.cols.join(' | ');var body=ids.map(function(id){return map[id].join(' | ');}).join(NL);return head+NL+body;}
+ var union=Array.from(new Set(ids1.concat(ids2))),inter=ids1.filter(function(x){return ids2.indexOf(x)>=0;}),diff=ids1.filter(function(x){return ids2.indexOf(x)<0;}),diff2=ids2.filter(function(x){return ids1.indexOf(x)<0;});
+ var out=['Câu 1a (1,0 điểm): '+ex.aAns,'Câu 1b (1,0 điểm) - liệt kê đầy đủ bảng kết quả:','Bảng phép hợp '+ex.r1.name+' ∪ '+ex.r2.name+':'+NL+table(union),'Bảng phép giao '+ex.r1.name+' ∩ '+ex.r2.name+':'+NL+table(inter),'Bảng phép trừ '+ex.r1.name+' - '+ex.r2.name+':'+NL+table(diff),'Bảng phép trừ chiều ngược lại '+ex.r2.name+' - '+ex.r1.name+':'+NL+table(diff2),'Câu 1c (1,0 điểm): '+ex.cAns,dAnswerText(ex)];
+ ex.cls.forEach(function(cl,i){out.push('Câu '+(i+2)+' (1,0 điểm): '+cl.steps+' Kết luận bao đóng = {'+cl.res.split('').join(', ')+'}.');});
+ ex.kys.forEach(function(ky,i){out.push('Câu '+(i+5)+' (1,5 điểm): '+ky.an+' '+ky.pr+' Tất cả các khóa: '+ky.res.map(function(k){return '{'+k.split('').join(', ')+'}';}).join('; ')+'.');});
+ return out.join(NL);
+}
+function xmlEsc(s){return String(s).split('&').join('&amp;').split('<').join('&lt;').split('>').join('&gt;').split(String.fromCharCode(34)).join('&quot;');}
+function excelHash(pw){var h=0;for(var i=pw.length-1;i>=0;i--){h=((h>>14)&1)|((h<<1)&0x7fff);h^=pw.charCodeAt(i);}h^=pw.length;h^=0xCE4B;return ('0000'+h.toString(16).toUpperCase()).slice(-4);}
+const CRC_TABLE=(function(){var t=[];for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1);t[n]=c>>>0;}return t;})();
+function crc32(bytes){var c=0xFFFFFFFF;for(var i=0;i<bytes.length;i++)c=CRC_TABLE[(c^bytes[i])&0xFF]^(c>>>8);return (c^0xFFFFFFFF)>>>0;}
+function zipStore(files){
+ var enc=new TextEncoder(),chunks=[],central=[],offset=0;
+ function u16(v){return [v&255,(v>>8)&255];}function u32(v){return [v&255,(v>>8)&255,(v>>16)&255,(v>>24)&255];}
+ files.forEach(function(f){
+  var name=enc.encode(f.name),data=enc.encode(f.text),crc=crc32(data);
+  var local=new Uint8Array([].concat(u32(0x04034b50),u16(20),u16(0x800),u16(0),u16(0),u16(0x21),u32(crc),u32(data.length),u32(data.length),u16(name.length),u16(0)));
+  chunks.push(local,name,data);
+  var cen=new Uint8Array([].concat(u32(0x02014b50),u16(20),u16(20),u16(0x800),u16(0),u16(0),u16(0x21),u32(crc),u32(data.length),u32(data.length),u16(name.length),u16(0),u16(0),u16(0),u16(0),u32(0),u32(offset)));
+  central.push(cen,name);offset+=local.length+name.length+data.length;
+ });
+ var cenSize=central.reduce(function(s,c){return s+c.length;},0);
+ var end=new Uint8Array([].concat(u32(0x06054b50),u16(0),u16(0),u16(files.length),u16(files.length),u32(cenSize),u32(offset),u16(0)));
+ var all=chunks.concat(central,[end]),total=all.reduce(function(s,c){return s+c.length;},0),out=new Uint8Array(total),pos=0;
+ all.forEach(function(c){out.set(c,pos);pos+=c.length;});return out;
+}
+function colName(n){var s='';n++;while(n>0){var m=(n-1)%26;s=String.fromCharCode(65+m)+s;n=Math.floor((n-1)/26);}return s;}
+function makeXlsxBytes(rows,protect){
+ var sheetRows=rows.map(function(row,ri){
+  var cells=row.map(function(v,ci){
+   var ref=colName(ci)+(ri+1);
+   if(typeof v==='number')return '<c r=\''+ref+'\'><v>'+v+'</v></c>';
+   return '<c r=\''+ref+'\' t=\'inlineStr\'><is><t xml:space=\'preserve\'>'+xmlEsc(v==null?'':v)+'</t></is></c>';
+  }).join('');
+  return '<row r=\''+(ri+1)+'\'>'+cells+'</row>';
+ }).join('');
+ var cols=rows[0].map(function(_,i){var w=i<5?20:(i<17?13:42);return '<col min=\''+(i+1)+'\' max=\''+(i+1)+'\' width=\''+w+'\' customWidth=\'1\'/>';}).join('');
+ var protection=protect?'<sheetProtection algorithmName=\'SHA-512\' hashValue=\'VXtPiJwL4lF3AMpAZMAX+oRDQru+ujYNEDXqwOmTD1cbZtncjiuoCaeA65tCid0hunIli1wDyaGuVlDNT2mdXg==\' saltValue=\'qUqB4HDipMxuBuoNA16Pwg==\' spinCount=\'100000\' sheet=\'1\' objects=\'1\' scenarios=\'1\'/>':'';
+ var sheet='<?xml version=\'1.0\' encoding=\'UTF-8\' standalone=\'yes\'?><worksheet xmlns=\'http://schemas.openxmlformats.org/spreadsheetml/2006/main\'><sheetViews><sheetView workbookViewId=\'0\'><pane ySplit=\'1\' topLeftCell=\'A2\' activePane=\'bottomLeft\' state=\'frozen\'/></sheetView></sheetViews><sheetFormatPr defaultRowHeight=\'18\'/><cols>'+cols+'</cols><sheetData>'+sheetRows+'</sheetData>'+protection+'</worksheet>';
+ var workbook='<?xml version=\'1.0\' encoding=\'UTF-8\' standalone=\'yes\'?><workbook xmlns=\'http://schemas.openxmlformats.org/spreadsheetml/2006/main\' xmlns:r=\'http://schemas.openxmlformats.org/officeDocument/2006/relationships\'><sheets><sheet name=\'KetQua\' sheetId=\'1\' r:id=\'rId1\'/></sheets></workbook>';
+ var rels='<?xml version=\'1.0\' encoding=\'UTF-8\' standalone=\'yes\'?><Relationships xmlns=\'http://schemas.openxmlformats.org/package/2006/relationships\'><Relationship Id=\'rId1\' Type=\'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument\' Target=\'xl/workbook.xml\'/></Relationships>';
+ var wbRels='<?xml version=\'1.0\' encoding=\'UTF-8\' standalone=\'yes\'?><Relationships xmlns=\'http://schemas.openxmlformats.org/package/2006/relationships\'><Relationship Id=\'rId1\' Type=\'http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet\' Target=\'worksheets/sheet1.xml\'/></Relationships>';
+ var types='<?xml version=\'1.0\' encoding=\'UTF-8\' standalone=\'yes\'?><Types xmlns=\'http://schemas.openxmlformats.org/package/2006/content-types\'><Default Extension=\'rels\' ContentType=\'application/vnd.openxmlformats-package.relationships+xml\'/><Default Extension=\'xml\' ContentType=\'application/xml\'/><Override PartName=\'/xl/workbook.xml\' ContentType=\'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml\'/><Override PartName=\'/xl/worksheets/sheet1.xml\' ContentType=\'application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml\'/></Types>';
+ return zipStore([{name:'[Content_Types].xml',text:types},{name:'_rels/.rels',text:rels},{name:'xl/workbook.xml',text:workbook},{name:'xl/_rels/workbook.xml.rels',text:wbRels},{name:'xl/worksheets/sheet1.xml',text:sheet}]);
+}
+function excelRows(subs){
+ var head=['Họ và tên','Lớp','Phòng thi','Mã đề','Bắt đầu','Nộp bài'].concat(FIELDS.map(function(f){return f.label;})).concat(['Tổng điểm']).concat(FIELDS.map(function(f){return 'Bài làm: '+f.label;}));
+ var rows=[head];
+ subs.forEach(function(s){rows.push([s.name,s.className,s.room||'',String(s.exam+1).padStart(2,'0'),s.startedAt,s.submittedAt].concat(FIELDS.map(function(f){return s.scores[f.id]||0;})).concat([s.total]).concat(FIELDS.map(function(f){return s.answers[f.id]||'';})));});
+ return rows;
+}
+if(typeof module!=='undefined'&&module.exports){module.exports={EXAMS:EXAMS,FIELDS:FIELDS,gradeExam:gradeExam,answerText:answerText,makeXlsxBytes:makeXlsxBytes,excelHash:excelHash,excelRows:excelRows};}
+
+let currentExam=0,student={},startedAt=null,timerId=null,secondsLeft=7200,currentSubmission=null,adminUnlocked=false,lastFocused=null;
+function el(id){return document.getElementById(id);}
+function esc(s){return xmlEsc(s);}
+function tableHtml(rel){
+ return '<p><b>Quan hệ '+esc(rel.name)+':</b></p><table><thead><tr>'+rel.cols.map(function(c){return '<th>'+esc(c)+'</th>';}).join('')+'</tr></thead><tbody>'+rel.rows.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+esc(c)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table>';
+}
+function fieldHtml(id,label,max,rows,hint){
+ return '<label for=\'f_'+id+'\'>'+esc(label)+' <span class=\'pts\'>('+String(max).replace('.',',')+' điểm)</span></label>'+(hint?'<p class=\'note\'>'+esc(hint)+'</p>':'')+'<textarea id=\'f_'+id+'\' rows=\''+rows+'\'></textarea>';
+}
+function resultTableHtml(id,label,max,ex){
+ var rows='';for(var r=0;r<6;r++){rows+='<tr>'+ex.r1.cols.map(function(c,ci){return '<td><input class=\'ansCell\' data-field=\''+id+'\' data-row=\''+r+'\' data-col=\''+ci+'\' placeholder=\''+esc(c)+'\'></td>';}).join('')+'</tr>';}
+ return '<label>'+esc(label)+' <span class=\'pts\'>('+String(max).replace('.',',')+' điểm)</span></label><p class=\'note\'>Điền đầy đủ từng bộ của bảng kết quả, mỗi dòng một bộ; dòng trống sẽ được bỏ qua.</p><div class=\'tableWrap\'><table class=\'ansTable\' id=\'t_'+id+'\'><thead><tr>'+ex.r1.cols.map(function(c){return '<th>'+esc(c)+'</th>';}).join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>';
+}
+function genericTableHtml(id,label,max,cols,rowLabels,hint){
+ var rows='';for(var r=0;r<rowLabels.length;r++){rows+='<tr>'+cols.map(function(c,ci){if(ci===0&&rowLabels[r])return '<td><input class=\'ansCell\' data-field=\''+id+'\' data-row=\''+r+'\' data-col=\'0\' value=\''+esc(rowLabels[r])+'\' readonly></td>';return '<td><input class=\'ansCell\' data-field=\''+id+'\' data-row=\''+r+'\' data-col=\''+ci+'\' placeholder=\''+esc(c)+'\'></td>';}).join('')+'</tr>';}
+ return '<label>'+esc(label)+' <span class=\'pts\'>('+String(max).replace('.',',')+' điểm)</span></label>'+(hint?'<p class=\'note\'>'+esc(hint)+'</p>':'')+'<div class=\'tableWrap\'><table class=\'ansTable\'><thead><tr>'+cols.map(function(c){return '<th>'+esc(c)+'</th>';}).join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>';
+}
+function constraintHtml(ex){var rels=relNames(ex),h='<label>d. '+esc(ex.dq)+' <span class=\'pts\'>(1,0 điểm)</span></label><p class=\'note\'>Trình bày từng ràng buộc theo đúng mẫu: <b>Nội dung</b>, <b>Bối cảnh</b>, <b>Bảng tầm ảnh hưởng</b>. Trong bảng tầm ảnh hưởng, chọn <b>+</b> nếu thao tác Thêm/Xóa/Sửa trên quan hệ đó có thể vi phạm ràng buộc và cần kiểm tra, chọn <b>-</b> nếu không ảnh hưởng.</p>';for(var ci=0;ci<3;ci++){h+='<div class=\'dBlock\'><p class=\'prompt\'><b>RBTV'+(ci+1)+'</b></p><label>Nội dung</label><textarea class=\'dContent\' data-i=\''+ci+'\' rows=\'2\' placeholder=\'Nội dung ràng buộc...\'></textarea><label>Bối cảnh:</label><input class=\'dContext\' data-i=\''+ci+'\' placeholder=\'Quan hệ/bối cảnh áp dụng...\'><p class=\'prompt\'><b>Bảng tầm ảnh hưởng:</b></p><div class=\'tableWrap\'><table class=\'ansTable\'><thead><tr><th></th><th>Thêm</th><th>Xóa</th><th>Sửa</th></tr></thead><tbody>'+rels.map(function(r){return '<tr><td><b>'+esc(r)+'</b></td>'+['Thêm','Xóa','Sửa'].map(function(op){return '<td><select class=\'dImpact\' data-i=\''+ci+'\' data-rel=\''+esc(r)+'\' data-op=\''+op+'\'><option value=\'\'>—</option><option value=\'+\'>+</option><option value=\'-\'>-</option></select></td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div></div>';}return h;}
+function renderExam(){
+ var ex=EXAMS[currentExam];
+ el('examInfo').textContent='Họ tên: '+student.name+' | Lớp: '+student.className+' | Phòng thi: '+(student.room||'')+' | ĐỀ '+String(currentExam+1).padStart(2,'0');
+ var h='<div class=\'card\'><h2>Câu 1 <span class=\'pts\'>(4,0 điểm)</span></h2>';
+ h+='<p class=\'prompt\'>Cho lược đồ quan hệ:</p><div class=\'schema\'>'+esc(ex.s)+'</div>';
+ h+='<p class=\'prompt\'>Cho bộ dữ liệu mẫu:</p><div class=\'grid\'><div>'+tableHtml(ex.r1)+'</div><div>'+tableHtml(ex.r2)+'</div></div>';
+ h+=fieldHtml('a','a. Xác định khóa chính và khóa ngoại cho các quan hệ trong lược đồ trên',1,5,'Mỗi quan hệ viết một dòng, tự trình bày khóa chính và khóa ngoại của quan hệ đó.');
+ h+='<p class=\'prompt\'><b>b. Tính kết quả phép hợp (∪), phép giao (∩) và phép trừ (-) giữa '+esc(ex.r1.name)+' và '+esc(ex.r2.name)+'.</b> <span class=\'pts\'>(1,0 điểm)</span></p>';
+ h+=resultTableHtml('bu','Bảng kết quả phép hợp '+ex.r1.name+' ∪ '+ex.r2.name,.34,ex);
+ h+=resultTableHtml('bi','Bảng kết quả phép giao '+ex.r1.name+' ∩ '+ex.r2.name,.33,ex);
+ h+=resultTableHtml('bd','Bảng kết quả phép trừ '+ex.r1.name+' - '+ex.r2.name,.33,ex);
+ h+=fieldHtml('c','c. '+ex.cq,1,4,'Dùng ký hiệu π, σ, ⋈. Có thể bấm nút ký hiệu ở đầu trang.');
+ h+=constraintHtml(ex);
+ h+='</div>';
+ ex.cls.forEach(function(cl,i){var n=i+2;h+='<div class=\'card\'><h2>Câu '+n+' <span class=\'pts\'>(1,0 điểm)</span></h2><p class=\'prompt\'>'+esc(cl.q)+'</p>';h+=fieldHtml('s'+n,'Trình bày các bước trung gian tính bao đóng',.6,7,'Trình bày từng bước tính bao đóng theo cách làm của em.');h+=fieldHtml('k'+n,'Kết luận bao đóng',.4,2,'Chỉ nhập tập thuộc tính kết luận.');h+='</div>';});
+ ex.kys.forEach(function(ky,i){var n=i+5;h+='<div class=\'card\'><h2>Câu '+n+' <span class=\'pts\'>(1,5 điểm)</span></h2><p class=\'prompt\'>'+esc(ky.q)+'</p>';h+='<p class=\'prompt\'><b>Cách 1</b></p><p class=\'prompt\'><b>Bước 1: Xác định</b></p>';h+=genericTableHtml('a'+n,'Vế trái, vế phải, tập nguồn',.3,['Mục','Thuộc tính'],['Vế trái','Vế phải','Tập nguồn (TN)'],'Điền thuộc tính vào cột bên phải; tập rỗng ghi {}.');h+='<textarea id=\'f_w'+n+'\' rows=\'6\' style=\'width:100%;min-height:140px;border:2px dashed #888;border-radius:8px;padding:10px;box-sizing:border-box\' placeholder=\'Học sinh thực hiện tại đây\'></textarea>';h+='<p class=\'prompt\'><b>Bước 2: Tìm khóa</b></p>';h+=genericTableHtml('p'+n,'Bảng xét Xi tìm khóa',.6,['Xi','TN ∪ Xi','(TN ∪ Xi)+','Siêu khóa','Khóa'],['','','','','','','',''],'Mỗi dòng xét một Xi là tập con của tập trung gian; dòng trống sẽ được bỏ qua. Cột Siêu khóa và Khóa ghi Có hoặc Không.');h+=fieldHtml('k'+n,'Kết luận tất cả các khóa',.6,2,'Nhập mỗi khóa cách nhau bởi dấu chấm phẩy.');h+='</div>';});
+ el('examBody').innerHTML=h;
+ document.querySelectorAll('textarea').forEach(function(t){t.addEventListener('focus',function(){lastFocused=t;});});
+}
+var EXAM_LIMIT_SECONDS=7200,attemptKey='';
+function normId(x){return String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9]/g,'');}
+function attemptStoreKey(name,cls,room){return 'xetdk2026_attempt_'+normId(name)+'_'+normId(cls)+'_'+normId(room);}
+function loadAttempt(k){try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}}
+function saveAttempt(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+function saveDraft(){if(!attemptKey)return;try{var d={f:{},c:[],dc:[],dx:[],di:[]};document.querySelectorAll('textarea,input').forEach(function(t){if(t.id&&t.id.indexOf('f_')===0)d.f[t.id]=t.value;});document.querySelectorAll('.ansCell').forEach(function(c){d.c.push([c.dataset.field,c.dataset.row,c.dataset.col,c.value]);});document.querySelectorAll('.dContent').forEach(function(t){d.dc.push(t.value);});document.querySelectorAll('.dContext').forEach(function(t){d.dx.push(t.value);});document.querySelectorAll('.dImpact').forEach(function(t){d.di.push(t.value);});localStorage.setItem(attemptKey+'_draft',JSON.stringify(d));}catch(e){}}
+function restoreDraft(){if(!attemptKey)return;try{var d=JSON.parse(localStorage.getItem(attemptKey+'_draft')||'null');if(!d)return;Object.keys(d.f||{}).forEach(function(id){var t=el(id);if(t)t.value=d.f[id];});(d.c||[]).forEach(function(a){var c=document.querySelector('.ansCell[data-field="'+a[0]+'"][data-row="'+a[1]+'"][data-col="'+a[2]+'"]');if(c)c.value=a[3];});document.querySelectorAll('.dContent').forEach(function(t,i){if(d.dc&&d.dc[i]!=null)t.value=d.dc[i];});document.querySelectorAll('.dContext').forEach(function(t,i){if(d.dx&&d.dx[i]!=null)t.value=d.dx[i];});document.querySelectorAll('.dImpact').forEach(function(t,i){if(d.di&&d.di[i]!=null)t.value=d.di[i];});}catch(e){}}
+function startTimer(deadline){
+ clearInterval(timerId);var end=deadline||(Date.now()+EXAM_LIMIT_SECONDS*1000);
+ function tick(){secondsLeft=Math.max(0,Math.ceil((end-Date.now())/1000));var m=Math.floor(secondsLeft/60),sec=secondsLeft%60;el('timer').textContent=String(m).padStart(2,'0')+':'+String(sec).padStart(2,'0');if(secondsLeft%5===0)saveDraft();if(secondsLeft<=0){clearInterval(timerId);submitExam(true);}}
+ tick();timerId=setInterval(tick,1000);
+}
+function collectAnswers(){var ans={};FIELDS.forEach(function(f){if(f.id==='d'){var contents=document.querySelectorAll('.dContent'),contexts=document.querySelectorAll('.dContext'),impacts=document.querySelectorAll('.dImpact');var any=false;contents.forEach(function(t){if(t.value.trim())any=true;});contexts.forEach(function(t){if(t.value.trim())any=true;});impacts.forEach(function(s){if(s.value)any=true;});if(!any){ans.d='';return;}var lines=[];for(var ci=0;ci<3;ci++){lines.push('RBTV'+(ci+1));lines.push('Nội dung: '+(contents[ci]?contents[ci].value.trim().split(NL).join(' '):''));lines.push('Bối cảnh: '+(contexts[ci]?contexts[ci].value.trim():''));var relMap={},relOrder=[];impacts.forEach(function(s){if(Number(s.dataset.i)!==ci)return;if(!relMap[s.dataset.rel]){relMap[s.dataset.rel]={};relOrder.push(s.dataset.rel);}relMap[s.dataset.rel][s.dataset.op]=s.value||'?';});lines.push('Bảng tầm ảnh hưởng RBTV'+(ci+1)+': '+relOrder.map(function(r){var m=relMap[r];return r+' Thêm '+(m['Thêm']||'?')+' Xóa '+(m['Xóa']||'?')+' Sửa '+(m['Sửa']||'?');}).join(' | '));}ans.d=lines.join(NL);return;}var cells=document.querySelectorAll('.ansCell[data-field=\''+f.id+'\']');if(cells.length){var rows={};cells.forEach(function(c){rows[c.dataset.row]=rows[c.dataset.row]||[];rows[c.dataset.row][Number(c.dataset.col)]=c.value.trim();});ans[f.id]=Object.keys(rows).sort().map(function(k){return rows[k];}).filter(function(r){if(f.id==='a'||f.id==='d'||f.id==='s2'||f.id==='s3'||f.id==='a5'||f.id==='a6')return r.slice(1).some(function(v){return v;});return r.some(function(v){return v;});}).map(function(r){if(f.id==='a')return r[0]+' | khóa chính: '+(r[1]||'')+(r[2]?' | khóa ngoại: '+r[2]:'');if(f.id==='d'||f.id==='p3'||f.id==='p5'||f.id==='p6')return r.filter(Boolean).join(' | ');if(f.id==='s2')return r.filter(Boolean).join(' -> ');if(f.id==='s3'||f.id==='a5'||f.id==='a6')return (r[0]||'')+' = '+(r[1]||'');return '('+r.join(', ')+')';}).join(NL);}else{var t=el('f_'+f.id);ans[f.id]=t?t.value.trim():'';}});[5,6].forEach(function(n){var w=el('f_w'+n);if(w&&w.value.trim()){var k='a'+n;ans[k]=ans[k]?ans[k]+NL+'Khoảng trống làm bài: '+w.value.trim():'Khoảng trống làm bài: '+w.value.trim();}});return ans;}
+function loadSubs(){try{return JSON.parse(localStorage.getItem('xetdk2026_submissions')||'[]');}catch(e){return[];}}
+function saveSubs(list){localStorage.setItem('xetdk2026_submissions',JSON.stringify(list));}
+function saveSubmission(sub){var list=loadSubs(),i=list.findIndex(function(x){return x.id===sub.id;});if(i>=0)list[i]=sub;else list.push(sub);saveSubs(list);}
+function submitExam(auto){
+ window.__submitting=true;
+ var ans=collectAnswers();
+ if(!auto){var empty=FIELDS.filter(function(f){return !ans[f.id];}).length;if(empty&&!confirm('Còn '+empty+' ý chưa làm. Bạn vẫn nộp bài?')){window.__submitting=false;return;}if(!empty&&!confirm('Bạn chắc chắn nộp bài?')){window.__submitting=false;return;}}
+ window.__submitting=false;
+ if(window.__submittedDone)return;window.__submittedDone=true;
+ if(attemptKey){var att2=loadAttempt(attemptKey)||{};att2.submitted=true;att2.submittedAt=Date.now();saveAttempt(attemptKey,att2);try{localStorage.removeItem(attemptKey+'_draft');}catch(e){}}
+ if(window.stopExamLock)window.stopExamLock();
+ clearInterval(timerId);
+ var graded=gradeExam(EXAMS[currentExam],ans);
+ currentSubmission={id:String(Date.now()),name:student.name,className:student.className,room:student.room||'',exam:currentExam,startedAt:startedAt.toLocaleString('vi-VN'),submittedAt:new Date().toLocaleString('vi-VN'),answers:ans,scores:graded.scores,total:graded.total,violations:window.__violations||0,examType:'XET_DK',device:navigator.userAgent,emailSent:false};
+ saveSubmission(currentSubmission);
+ el('examView').classList.add('hidden');renderResult();sendPhieuEmail();
+}
+function renderResult(){
+ var s=currentSubmission;if(!s)return;
+ el('resultView').classList.remove('hidden');
+ el('resultInfo').textContent='Họ tên: '+s.name+' | Lớp: '+s.className+' | Phòng thi: '+(s.room||'')+' | Mã đề: '+String(s.exam+1).padStart(2,'0')+' | Nộp bài: '+s.submittedAt;
+ el('totalScore').textContent=String(s.total).replace('.',',');
+ el('breakdownBody').innerHTML=FIELDS.map(function(f){
+  return '<tr><td>'+esc(f.label)+'</td><td>'+String(f.max).replace('.',',')+'</td><td><input type=\'number\' min=\'0\' max=\''+f.max+'\' step=\'0.01\' value=\''+(s.scores[f.id]||0)+'\' data-field=\''+f.id+'\' '+(adminUnlocked?'':'disabled')+'></td><td><div class=\'answerText\'>'+esc(s.answers[f.id]||'(chưa làm)')+'</div></td></tr>';
+ }).join('');
+ document.querySelectorAll('#breakdownBody input').forEach(function(inp){inp.addEventListener('change',function(){
+  var f=FIELDS.find(function(x){return x.id===inp.dataset.field;});var v=Math.max(0,Math.min(f.max,parseFloat(inp.value)||0));inp.value=v;currentSubmission.scores[f.id]=round2(v);
+  currentSubmission.total=round2(FIELDS.reduce(function(sum,x){return sum+(currentSubmission.scores[x.id]||0);},0));
+  el('totalScore').textContent=String(currentSubmission.total).replace('.',',');saveSubmission(currentSubmission);renderSubmissionList();renderPhieu();
+ });});
+ el('editNote').textContent=adminUnlocked?'Quyền admin đã mở: bạn có thể chỉnh điểm từng ý, tổng điểm và phiếu chấm điểm sẽ cập nhật theo điểm đã chỉnh.':'Điểm do hệ thống tự chấm theo thang điểm. Chỉ admin mới chỉnh được điểm sau khi mở quyền admin bằng email quản trị.';
+ renderPhieu();el('resultView').scrollIntoView({behavior:'smooth'});
+}
+function safeName(s){return norm(s).split('').map(function(ch){return /[a-z0-9]/.test(ch)?ch:'_';}).join('');}
+function downloadBytes(bytes,filename){var blob=new Blob([bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=filename;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);}
+function fmtD(x){return String(round2(x)).replace('.',',');}
+function phieuHTML(){
+ var s=currentSubmission;if(!s)return '';
+ var ex=EXAMS[s.exam],sc=s.scores,code=String(s.exam+1).padStart(2,'0');
+ function sum(ids){return round2(ids.reduce(function(t,id){return t+(sc[id]||0);},0));}
+ function row(tt,nd,chuan,cham,cls){return '<tr><td class=\'pc '+(cls||'')+'\'>'+tt+'</td><td class=\''+(cls||'')+'\'>'+nd+'</td><td class=\'pc\'>'+chuan+'</td><td class=\'pc pb\'>'+cham+'</td></tr>';}
+ var rels=ex.s.split(';').map(function(x){return x.split('(')[0].trim();}).join(', ');
+ var logoEl=document.querySelector('.logoBadge img');var logo=logoEl?logoEl.src:'';
+ var clSet=(ex.cl.q.match(/\{[^}]+\}/)||[''])[0];var qRel=(ex.ky.q.match(/Q\([^)]+\)/)||[''])[0];
+ var now=new Date();
+ var h='<div class=\'phieu\'>';
+ h+='<table class=\'ptop\'><tr><td class=\'plogo\' rowspan=\'3\'>'+(logo?'<img src=\''+logo+'\' alt=\'Logo trường\'>':'')+'</td><td class=\'pb\'>TRƯỜNG CAO ĐẲNG KỸ THUẬT CÔNG NGHỆ<br>BÀ RỊA – VŨNG TÀU</td></tr><tr><td class=\'pb\'>PHIẾU CHẤM ĐIỂM</td></tr><tr><td class=\'pb\'>KIỂM TRA XÉT ĐIỀU KIỆN DỰ THI</td></tr></table>';
+ h+='<div class=\'pcenter\'><p class=\'pb\'>TÊN MĐ: CƠ SỞ DỮ LIỆU; MÃ MĐ: MĐ 12</p><p class=\'pb\'>TRÌNH ĐỘ ĐÀO TẠO: CAO ĐẲNG</p><p class=\'pb\'>NGHỀ: CÔNG NGHỆ THÔNG TIN</p><p class=\'pb\'>HÌNH THỨC THI: THỰC HÀNH</p><p>Thời gian làm bài: 90 phút</p></div>';
+ h+='<div class=\'pcode\'>MÃ ĐỀ '+code+'</div>';
+ h+='<p class=\'pinfo\'>Họ và tên HSSV: <b>'+esc(s.name)+'</b>.................... Lớp: <b>'+esc(s.className)+'</b>................ Phòng thi: <b>'+esc(s.room||'')+'</b>........</p>';
+ h+='<table><thead><tr><th style=\'width:70px\'>TT</th><th>Nội dung tiêu chí chấm</th><th style=\'width:90px\'>Điểm chuẩn</th><th style=\'width:90px\'>Điểm chấm</th></tr></thead><tbody>';
+ h+=row('I','Chất lượng sản phẩm','','','pb pi');
+ h+=row('II','Thao tác kỹ thuật','','','pb pi');
+h+=row('Câu 1','[Lược đồ CSDL '+esc(rels)+']','4.0 đ',fmtD(sum(['a','bu','bi','bd','c','d']))+' đ','pb');
+h+=row('Ý 1a','Xác định khóa chính và khóa ngoại của các quan hệ '+esc(rels),'1.0 đ',fmtD(sc.a||0)+' đ');
+h+=row('Ý 1b','Tính kết quả các phép toán tập hợp Hợp (∪), Giao (∩) và Trừ (-) trên 2 bảng '+esc(ex.r1.name)+' và '+esc(ex.r2.name),'1.0 đ',fmtD(sum(['bu','bi','bd']))+' đ');
+h+=row('Ý 1c','Viết biểu thức Đại số quan hệ: '+esc(ex.cq),'1.0 đ',fmtD(sc.c||0)+' đ');
+h+=row('Ý 1d','Phát biểu và xác định các Ràng buộc toàn vẹn: '+esc(ex.dq),'1.0 đ',fmtD(sc.d||0)+' đ');
+ex.cls.forEach(function(cl,i){var n=i+2;var set=(cl.q.match(/\\{[^}]+\\}/)||[''])[0];h+=row('Câu '+n,'[Tính bao đóng của tập thuộc tính '+esc(set)+'+]','1.0 đ',fmtD(sum(['s'+n,'k'+n]))+' đ','pb');h+=row('Ý '+n+'a','Trình bày các bước trung gian tính bao đóng tập thuộc tính dựa trên tập phụ thuộc hàm','0.6 đ',fmtD(sc['s'+n]||0)+' đ');h+=row('Ý '+n+'b','Kết luận tập bao đóng thuộc tính hoàn chỉnh','0.4 đ',fmtD(sc['k'+n]||0)+' đ');});
+ex.kys.forEach(function(ky,i){var n=i+5;var qRel=(ky.q.match(/Q\\([^)]+\\)/)||[''])[0];h+=row('Câu '+n,'[Xác định tất cả các khóa của lược đồ quan hệ '+esc(qRel)+']','1.5 đ',fmtD(sum(['a'+n,'p'+n,'k'+n]))+' đ','pb');h+=row('Ý '+n+'a','Bước 1: Xác định vế trái, vế phải, tập nguồn','0.3 đ',fmtD(sc['a'+n]||0)+' đ');h+=row('Ý '+n+'b','Bước 2: Bảng xét Xi tìm khóa','0.6 đ',fmtD(sc['p'+n]||0)+' đ');h+=row('Ý '+n+'c','Kết luận tập hợp tất cả các khóa chính thức','0.6 đ',fmtD(sc['k'+n]||0)+' đ');});
+ h+=row('III','Thời gian: Quá thời gian làm bài: Không chấm','','','pb');
+ h+=row('IV','An toàn và 5S: Mất an toàn cho người và thiết bị: không chấm','','','pb');
+ h+=row('','Tổng','<b>10 đ</b>','<b>'+fmtD(s.total)+' đ</b>','pb');
+ h+='</tbody></table>';
+ h+='<p class=\'pdate\'>Thành phố Hồ Chí Minh, ngày '+now.getDate()+' tháng '+(now.getMonth()+1)+' năm '+now.getFullYear()+'</p>';
+ h+='<table class=\'psign\'><tr><td><b>CÁN BỘ CHẤM THI 1</b><br>(Ký, ghi rõ họ tên)</td><td><b>CÁN BỘ CHẤM THI 2</b><br>(Ký, ghi rõ họ tên)</td></tr></table>';
+ h+='<div style=\'flex:1 1 auto;min-height:300px\'></div><table class=\'pfoot\'><tr><td class=\'pf-left\'>BM.QT.PĐT.06.07</td><td class=\'pf-center\'>Ban hành lần: 01</td><td class=\'pf-right\'>Ngày có hiệu lực 01/4/2026</td></tr></table>';
+ h+='</div>';
+ return h;
+}function renderPhieu(){var w=el('phieuWrap');if(w)w.innerHTML=phieuHTML();var b=el('excelBtn');if(b)b.style.display=adminUnlocked?'':'none';}
+function phieuFileName(s){return 'PhieuChamDiem_'+safeName(s.name)+'_'+safeName(s.className)+'_De'+String(s.exam+1).padStart(2,'0')+'.html';}
+function phieuDoc(s){
+ var prev=currentSubmission;currentSubmission=s;
+ var style=document.querySelector('style').textContent;
+ var doc='<!DOCTYPE html><html lang=\'vi\'><head><meta charset=\'utf-8\'><title>Phiếu chấm điểm - '+esc(s.name)+' - Mã đề '+String(s.exam+1).padStart(2,'0')+'</title><style>'+style+'@page{size:A4;margin:12mm}html,body{margin:0;padding:0;background:#fff}main{max-width:none;margin:0;padding:0}#resultView{box-shadow:none;padding:0;margin:0}.phieu{border:0;margin:0;padding:0;font-size:14px;line-height:1.35}.phieu th,.phieu td{padding:5px 7px}.phieu .pcenter p{margin:2px 0}.phieu .pcode{margin:8px 0}.phieu .pinfo{margin:10px 0}.phieu{min-height:275mm}.phieu .pfoot{margin-top:auto}.phieu .psign{margin-top:22px}.phieu .psign td{height:60px}.phieu .ptop{width:100%;border-collapse:collapse;margin-bottom:10px}.phieu .ptop td{border:1.5px solid #000;text-align:center;padding:6px}.phieu .ptop .plogo{width:170px}.phieu .ptop img{width:110px;height:auto}.phieu .pdate{text-align:right;font-style:italic;margin:8px 0 10px;box-sizing:border-box;padding-right:4px}</style></head><body><main><section id=\'resultView\'><div id=\'phieuWrap\'>'+phieuHTML()+'</div></section></main></body></html>';
+ currentSubmission=prev;return doc;
+}
+function downloadPhieu(){
+ if(!currentSubmission)return;var s=currentSubmission;
+ var blob=new Blob([phieuDoc(s)],{type:'text/html;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+ a.download=phieuFileName(s);
+ document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+}function pendingEmailIds(){try{return JSON.parse(localStorage.getItem('xetdk2026_pending_email')||'[]');}catch(e){return[];}}
+function setPendingEmail(id,on){var a=pendingEmailIds().filter(function(x){return x!==id;});if(on)a.push(id);try{localStorage.setItem('xetdk2026_pending_email',JSON.stringify(a));}catch(e){}}
+function flushPendingEmails(){var ids=pendingEmailIds();if(!ids.length)return;loadSubs().forEach(function(s){if(ids.indexOf(s.id)>=0&&!s.emailSent)sendPhieuEmail(s);});}
+function sendToBackend(s,lines,code,st,btn){
+ var payload={action:'submit',examType:'XET_DIEU_KIEN',driveFolder:'CSDL_MD12_2DE_XET_DIEU_KIEN',submission:s,subject:'[XÉT ĐIỀU KIỆN CSDL] Phiếu chấm điểm - '+s.name+' - '+s.className+' - Phòng '+(s.room||'')+' - Mã đề '+code+' - '+fmtD(s.total)+'/10 đ',message:lines.join('\n'),phieuName:phieuFileName(s),phieuHtml:phieuDoc(s)};
+ fetch(backendUrl(),{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
+ .then(function(r){return r.json();})
+ .then(function(j){if(!j||!j.ok)throw new Error((j&&j.error)||'backend error');s.emailSent=true;s.savedCentral=true;saveSubmission(s);setPendingEmail(s.id,false);if(currentSubmission&&currentSubmission.id===s.id){if(st)st.textContent='Đã lưu bài lên máy chủ chung và gửi phiếu chấm điểm kèm file đính kèm thẳng vào email ngapt@bctech.edu.vn.';if(btn)btn.style.display='none';}renderSubmissionList();})
+ .catch(function(){s.emailSent=false;saveSubmission(s);setPendingEmail(s.id,true);if(currentSubmission&&currentSubmission.id===s.id){if(st)st.textContent='Chưa lưu/gửi được lên máy chủ (mất mạng hoặc máy chủ chưa phản hồi). Bài đã lưu trên thiết bị này và sẽ tự gửi lại khi có mạng; hoặc bấm nút bên dưới để gửi lại ngay.';if(btn)btn.style.display='';}renderSubmissionList();});
+}
+function loadBackendSubs(){
+ var msg=el('backendMsg');
+ if(!backendUrl()){if(msg)msg.textContent='Máy chủ chung chưa bật: cần deploy backend Google Apps Script bằng tài khoản ngapt@bctech.edu.vn rồi nhúng Web app URL vào file. Xem HUONG-DAN-BACKEND.txt.';return;}
+ var pass=el('adminPass')?el('adminPass').value:'';try{if(!pass)pass=localStorage.getItem('csdl2026_admin_pass')||'';if(pass&&el('adminPass'))el('adminPass').value=pass;}catch(e){}
+ if(!pass){if(msg)msg.textContent='Nhập mật khẩu admin máy chủ một lần rồi bấm Tải tất cả bài từ máy chủ; từ lần sau mở quyền admin sẽ tự hiện tất cả bài học sinh ở dưới.';if(el('adminPass'))el('adminPass').focus();return;}
+ if(msg)msg.textContent='Đang tải tất cả bài từ máy chủ...';
+ fetch(backendUrl()+'?action=list&pass='+encodeURIComponent(pass))
+ .then(function(r){return r.json();})
+ .then(function(j){if(!j||!j.ok)throw new Error((j&&j.error)||'backend error');var list=loadSubs(),byId={};list.forEach(function(s,i){byId[s.id]=i;});(j.submissions||[]).forEach(function(s){if(s&&s.id){if(byId[s.id]!==undefined)list[byId[s.id]]=s;else{byId[s.id]=list.length;list.push(s);}}});try{localStorage.setItem('csdl2026_admin_pass',pass);}catch(e){}saveSubs(list);renderSubmissionList();if(msg)msg.textContent='Đã tải từ máy chủ: tổng số bài đã nộp từ mọi thiết bị là '+list.length+' bài.';})
+ .catch(function(e){if(msg)msg.textContent='Không tải được bài từ máy chủ: '+e.message+'. Kiểm tra mật khẩu admin máy chủ và kết nối internet.';});
+}
+function sendPhieuEmail(sub){
+ var s=sub||currentSubmission;if(!s)return;
+ var st=el('emailStatus'),btn=el('resendEmailBtn');
+ var code=String(s.exam+1).padStart(2,'0');
+ if(st)st.textContent='Đang tự động gửi phiếu chấm điểm vào email ngapt@bctech.edu.vn...';
+ var lines=['PHIẾU CHẤM ĐIỂM - KIỂM TRA XÉT ĐIỀU KIỆN DỰ THI','TÊN MĐ: CƠ SỞ DỮ LIỆU; MÃ MĐ: MĐ 12','MÃ ĐỀ '+code,'Họ và tên HSSV: '+s.name+' | Lớp: '+s.className+' | Phòng thi: '+(s.room||''),'Bắt đầu: '+s.startedAt+' | Nộp bài: '+s.submittedAt,'Vi phạm rời màn hình quá 30 giây: '+(s.violations||0)+' lần','Thiết bị nộp bài: '+(s.device||navigator.userAgent),''];
+ FIELDS.forEach(function(f){lines.push(f.label+': '+fmtD(s.scores[f.id]||0)+' / '+fmtD(f.max)+' đ');});
+ lines.push('TỔNG: '+fmtD(s.total)+' / 10 đ','');
+ FIELDS.forEach(function(f){lines.push('--- Bài làm '+f.label+' ---',s.answers[f.id]||'(trống)','');});
+ if(backendUrl()){sendToBackend(s,lines,code,st,btn);return;}
+ var fd=new FormData();
+ fd.append('_subject','[XÉT ĐIỀU KIỆN CSDL] Phiếu chấm điểm - '+s.name+' - '+s.className+' - Mã đề '+code+' - '+fmtD(s.total)+'/10 đ');
+ fd.append('_template','table');fd.append('_captcha','false');
+ fd.append('Họ và tên HSSV',s.name);fd.append('Lớp',s.className);fd.append('Phòng thi',s.room||'');fd.append('Mã đề',code);
+ fd.append('Tổng điểm',fmtD(s.total)+' / 10 đ');fd.append('Nộp bài',s.submittedAt);
+ fd.append('message',lines.join('\n'));
+ fd.append('attachment',new Blob([phieuDoc(s)],{type:'text/html;charset=utf-8'}),phieuFileName(s));
+ var ctrl=('AbortController' in window)?new AbortController():null;
+ var timer=ctrl?setTimeout(function(){ctrl.abort();},25000):null;
+ fetch('https://formsubmit.co/ngapt@bctech.edu.vn',{method:'POST',mode:'no-cors',body:fd,signal:ctrl?ctrl.signal:undefined})
+ .then(function(){if(timer)clearTimeout(timer);s.emailSent=true;saveSubmission(s);setPendingEmail(s.id,false);if(currentSubmission&&currentSubmission.id===s.id){if(st)st.textContent='Đã gửi phiếu chấm điểm kèm file đính kèm vào email ngapt@bctech.edu.vn. Nếu đây là lần đầu, hộp thư sẽ nhận thư kích hoạt của FormSubmit trước — bấm Activate Form trong thư đó rồi nộp/gửi lại để phiếu vào hộp thư.';if(btn)btn.style.display='none';}renderSubmissionList();})
+ .catch(function(){if(timer)clearTimeout(timer);s.emailSent=false;saveSubmission(s);setPendingEmail(s.id,true);if(currentSubmission&&currentSubmission.id===s.id){if(st)st.textContent='Chưa gửi được email (mất mạng hoặc dịch vụ gửi mail chưa phản hồi). Bài đã lưu trên thiết bị này và sẽ tự gửi lại khi có mạng; hoặc bấm nút bên dưới để gửi lại ngay.';if(btn)btn.style.display='';}renderSubmissionList();});
+}function downloadCurrent(){if(!currentSubmission)return;var s=currentSubmission;downloadBytes(makeXlsxBytes(excelRows([s]),!adminUnlocked),'Diem_'+safeName(s.name)+'_'+safeName(s.className)+'_De'+String(s.exam+1).padStart(2,'0')+'.xlsx');}
+function renderSubmissionList(){
+ var list=loadSubs(),box=el('submissionList');if(!box)return;
+ var cnt=el('subCount');if(cnt)cnt.textContent='Tổng số bài đã nộp: '+list.length+' bài.';
+ if(!list.length){box.innerHTML='<p class=\'note\'>Chưa có bài nộp nào trên trình duyệt/máy này.</p>';return;}
+ var q=el('subSearch')?norm(el('subSearch').value.trim()):'';
+ var entries=list.map(function(s,i){return {s:s,i:i};}).filter(function(e){if(!q)return true;var s=e.s;return norm(s.name+' '+s.className+' '+(s.room||'')+' '+String(s.exam+1).padStart(2,'0')).indexOf(q)>=0;});
+ entries.sort(function(a,b){return Number(b.s.id)-Number(a.s.id);});
+ if(!entries.length){box.innerHTML='<p class=\'note\'>Không tìm thấy bài nào khớp.</p>';return;}
+ box.innerHTML=entries.map(function(e){var s=e.s;return '<p><b>'+esc(s.name)+'</b> - '+esc(s.className)+' - Phòng thi: '+esc(s.room||'')+' - Mã đề '+String(s.exam+1).padStart(2,'0')+' - '+String(s.total).replace('.',',')+' điểm - Vi phạm: '+(s.violations||0)+' - Email: '+(s.emailSent?'đã gửi':'chưa gửi')+' - '+esc(s.submittedAt)+' <button class=\'secondary\' data-load=\''+e.i+'\'>Xem bài làm/chỉnh điểm</button> <button class=\'secondary\' data-mail=\''+e.i+'\'>Gửi lại email</button> <button class=\'danger\' data-del=\''+e.i+'\'>Xóa</button></p>';}).join('');
+ box.querySelectorAll('[data-load]').forEach(function(b){b.addEventListener('click',function(){currentSubmission=loadSubs()[Number(b.dataset.load)];el('loginView').classList.add('hidden');renderResult();});});
+ box.querySelectorAll('[data-mail]').forEach(function(b){b.addEventListener('click',function(){var s=loadSubs()[Number(b.dataset.mail)];if(s)sendPhieuEmail(s);});});
+ box.querySelectorAll('[data-del]').forEach(function(b){b.addEventListener('click',function(){if(!confirm('Xóa bài nộp này khỏi máy?'))return;var l=loadSubs();l.splice(Number(b.dataset.del),1);saveSubs(l);renderSubmissionList();});});
+}
+function init(){
+ var symbols=['π','σ','⋈','∪','∩','→','≤','≥','∧','{','}'];
+ el('symbolBar').innerHTML=symbols.map(function(s){return '<button type=\'button\' data-sym=\''+s+'\'>'+s+'</button>';}).join('');
+ el('symbolBar').querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){if(!lastFocused)return;var t=lastFocused,start=t.selectionStart||t.value.length;t.value=t.value.slice(0,start)+b.dataset.sym+t.value.slice(t.selectionEnd||start);t.focus();t.selectionStart=t.selectionEnd=start+b.dataset.sym.length;});});
+ el('answerExam').innerHTML=EXAMS.map(function(_,i){return '<option value=\''+i+'\'>Mã đề '+String(i+1).padStart(2,'0')+'</option>';}).join('');
+ function showAnswer(){el('answerText').textContent=answerText(EXAMS[Number(el('answerExam').value)]);}
+ el('answerExam').addEventListener('change',showAnswer);showAnswer();
+ function pickExamForStudent(name,cls){
+  var bag=[];
+  try{bag=JSON.parse(localStorage.getItem('xetdk2026_exam_bag')||'[]')||[];}catch(e){bag=[];}
+  bag=bag.filter(function(v){return typeof v==='number'&&v>=0&&v<EXAMS.length;});
+  if(!bag.length){
+   bag=EXAMS.map(function(_,i){return i;});
+   for(var i=bag.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=bag[i];bag[i]=bag[j];bag[j]=t;}
+  }
+  var picked=bag.pop();
+  try{localStorage.setItem('xetdk2026_exam_bag',JSON.stringify(bag));}catch(e){}
+  return picked;
+ }
+ var examLocked=false,examStarted=false,violations=0,lastViolationAt=0,wasFullscreen=false,graceUntil=0,awaySince=0,awayReason='',awayCounted=false,awayTimer=null;
+ function isTouchDevice(){try{return window.matchMedia&&window.matchMedia('(pointer:coarse)').matches;}catch(e){return false;}}
+ function enterFullscreen(){if(isTouchDevice())return;try{var p=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(function(){});if(navigator.keyboard&&navigator.keyboard.lock)navigator.keyboard.lock(['Escape']).catch(function(){});}catch(e){}}
+ function startAway(reason){if(!examStarted||!examLocked||window.__submitting||awaySince)return;awaySince=Date.now();awayReason=reason;awayCounted=false;clearTimeout(awayTimer);awayTimer=setTimeout(function(){if(awaySince&&!awayCounted&&Date.now()-awaySince>30000){awayCounted=true;registerViolation(awayReason+' quá 30 giây');}},30100);} function endAway(){if(!awaySince)return;var elapsed=Date.now()-awaySince;var reason=awayReason;var counted=awayCounted;awaySince=0;awayReason='';awayCounted=false;clearTimeout(awayTimer);if(elapsed>30000&&!counted)registerViolation(reason+' quá 30 giây ('+Math.round(elapsed/1000)+' giây)');} function updateViolationInfo(){var v=el('violationInfo');if(v)v.textContent='Vi phạm rời màn hình quá 30 giây: '+violations+'/3';}
+ function registerViolation(reason){
+  if(!examLocked||window.__submitting)return;
+  var now=Date.now();if(now<graceUntil)return;if(now-lastViolationAt<1500)return;lastViolationAt=now;
+  violations++;window.__violations=violations;updateViolationInfo();
+  if(violations>=3){examLocked=false;el('lockOverlay').classList.add('hidden');alert('Bạn đã vi phạm rời màn hình thi 3 lần ('+reason+'). Hệ thống tự nộp bài.');submitExam(true);return;}
+  el('lockMsg').textContent='Hệ thống phát hiện bạn vừa '+reason+'. Đây là lần vi phạm '+violations+'/3. Vi phạm đủ 3 lần sẽ tự nộp bài ngay.';
+  el('lockOverlay').classList.remove('hidden');
+ }
+ window.startExamLock=function(){examStarted=true;examLocked=true;violations=0;awaySince=0;awayReason='';awayCounted=false;clearTimeout(awayTimer);window.__violations=0;lastViolationAt=0;wasFullscreen=false;graceUntil=Date.now()+5000;updateViolationInfo();enterFullscreen();};
+ window.stopExamLock=function(){examStarted=false;examLocked=false;awaySince=0;awayReason='';awayCounted=false;clearTimeout(awayTimer);el('lockOverlay').classList.add('hidden');try{if(navigator.keyboard&&navigator.keyboard.unlock)navigator.keyboard.unlock();if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();}catch(e){}};
+ el('resumeBtn').addEventListener('click',function(){el('lockOverlay').classList.add('hidden');graceUntil=Date.now()+3000;enterFullscreen();window.focus();});
+ document.addEventListener('visibilitychange',function(){if(document.hidden)startAway('chuyển sang tab/cửa sổ khác');else endAway();});
+ window.addEventListener('blur',function(){startAway('chuyển sang cửa sổ/ứng dụng khác');}); window.addEventListener('focus',function(){if(!document.hidden)endAway();}); window.addEventListener('pagehide',function(){startAway('rời khỏi trang thi');}); window.addEventListener('pageshow',function(){endAway();});
+ document.addEventListener('fullscreenchange',function(){if(document.fullscreenElement){wasFullscreen=true;endAway();}else if(examLocked&&wasFullscreen){wasFullscreen=false;startAway('thoát chế độ toàn màn hình');}});
+ document.addEventListener('contextmenu',function(e){if(examLocked)e.preventDefault();});
+ ['copy','cut','paste'].forEach(function(ev){document.addEventListener(ev,function(e){if(examLocked)e.preventDefault();});});
+ document.addEventListener('keydown',function(e){
+  if(!examLocked)return;
+  var k=(e.key||'').toLowerCase();
+  if(e.key==='F12'||((e.ctrlKey||e.metaKey)&&['t','n','w','r','p','s','u'].indexOf(k)>=0)||((e.ctrlKey||e.metaKey)&&e.shiftKey&&['i','j','c'].indexOf(k)>=0)){e.preventDefault();e.stopPropagation();}
+ },true);
+ window.addEventListener('beforeunload',function(e){if(examLocked){e.preventDefault();e.returnValue='Bạn đang làm bài thi. Rời khỏi trang sẽ mất bài làm.';}});
+ el('startBtn').addEventListener('click',function(){
+  var name=el('studentName').value.trim(),cls=el('studentClass').value.trim(),room=el('studentRoom').value.trim();
+  if(!name||!cls||!room){alert('Vui lòng nhập đầy đủ họ tên, lớp và phòng thi.');return;}
+  var akey=attemptStoreKey(name,cls,room),att=adminUnlocked?null:loadAttempt(akey),now=Date.now();
+  if(att&&att.submitted){alert('Bạn đã làm bài thi này rồi. Mỗi học sinh chỉ được làm 1 lần.');return;}
+  if(att&&att.deadline&&now>=att.deadline){alert('Đã hết thời gian làm bài 120 phút. Mỗi học sinh chỉ được làm 1 lần.');return;}
+  attemptKey=adminUnlocked?'':akey;window.__submittedDone=false;
+  var deadline=att&&att.deadline?att.deadline:now+EXAM_LIMIT_SECONDS*1000;
+  if(attemptKey&&!att)saveAttempt(attemptKey,{startedAt:now,deadline:deadline,submitted:false});
+  student={name:name,className:cls,room:room};currentExam=pickExamForStudent(name,cls);startedAt=att&&att.startedAt?new Date(att.startedAt):new Date();window.__examDeadline=deadline;
+  el('loginView').classList.add('hidden');el('adminPanel').classList.add('hidden');el('resultView').classList.add('hidden');el('examView').classList.remove('hidden');
+  renderExam();restoreDraft();startTimer(window.__examDeadline);window.scrollTo(0,0);window.startExamLock();
+ });
+ el('submitBtn').addEventListener('click',function(){submitExam(false);});
+ el('downloadBtn').addEventListener('click',function(){window.print();});
+  el('phieuFileBtn').addEventListener('click',downloadPhieu);
+  el('excelBtn').addEventListener('click',downloadCurrent);el('resendEmailBtn').addEventListener('click',function(){sendPhieuEmail();});
+ if(el('subSearch'))el('subSearch').addEventListener('input',renderSubmissionList);
+ if(el('loadBackendBtn'))el('loadBackendBtn').addEventListener('click',loadBackendSubs);
+ if(el('exportJsonBtn'))el('exportJsonBtn').addEventListener('click',function(){var blob=new Blob([JSON.stringify(loadSubs(),null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='BaiDaNop_CSDL_MD12.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);});
+ if(el('importJsonFile'))el('importJsonFile').addEventListener('change',function(ev){var f=ev.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var arr=JSON.parse(r.result);if(!Array.isArray(arr))throw new Error('bad');var list=loadSubs(),ids={};list.forEach(function(s){ids[s.id]=1;});var added=0;arr.forEach(function(s){if(s&&s.id&&!ids[s.id]){list.push(s);ids[s.id]=1;added++;}});saveSubs(list);renderSubmissionList();alert('Đã nhập thêm '+added+' bài. Tổng số bài: '+list.length+'.');}catch(e){alert('File gom bài không đúng định dạng.');}};r.readAsText(f);ev.target.value='';});
+ window.addEventListener('online',flushPendingEmails);flushPendingEmails();
+ el('againBtn').addEventListener('click',function(){el('resultView').classList.add('hidden');el('loginView').classList.remove('hidden');window.scrollTo(0,0);});
+ el('adminBtn').addEventListener('click',function(){
+  if(el('adminEmail').value.trim().toLowerCase()!==ADMIN_EMAIL){el('adminMsg').textContent='Email admin không đúng.';return;}
+  adminUnlocked=true;el('adminMsg').textContent='Đã mở quyền admin.';el('adminPanel').classList.remove('hidden');renderSubmissionList();if(currentSubmission)renderResult();try{var sp=localStorage.getItem('csdl2026_admin_pass')||'';if(sp&&el('adminPass'))el('adminPass').value=sp;}catch(e){}loadBackendSubs();if(!window.__adminRefreshTimer){window.__adminRefreshTimer=setInterval(function(){if(adminUnlocked&&!el('adminPanel').classList.contains('hidden'))loadBackendSubs();},30000);}setTimeout(function(){var t=el('submissionList');if(t)t.scrollIntoView({behavior:'smooth',block:'start'});},600);
+ });
+ el('closeAdminBtn').addEventListener('click',function(){el('adminPanel').classList.add('hidden');});
+ el('exportAllBtn').addEventListener('click',function(){var list=loadSubs();if(!list.length){alert('Chưa có bài nộp nào trên máy này.');return;}downloadBytes(makeXlsxBytes(excelRows(list),false),'Diem_CSDL_2026_ToanBo.xlsx');});
+}
+if(typeof document!=='undefined')init();
+</script>
+</body>
+</html>
